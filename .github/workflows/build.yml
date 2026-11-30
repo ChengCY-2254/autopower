@@ -36,10 +36,10 @@ jobs:
         run: |
           mkdir -p "$THEOS/sdks"
           cd "$THEOS/sdks"
-          echo "下载 iOS 14.5 SDK..."
-          curl -fsSL https://github.com/theos/sdks/releases/download/master-146e41f/iPhoneOS14.5.sdk.tar.xz -O
-          tar xzf iPhoneOS14.5.sdk.tar.xz
-          rm iPhoneOS14.5.sdk.tar.xz
+          echo "下载 iOS 16.5 SDK..."
+          curl -fsSL https://github.com/theos/sdks/releases/download/master-146e41f/iPhoneOS16.5.sdk.tar.xz -O
+          tar xzf iPhoneOS16.5.sdk.tar.xz
+          rm iPhoneOS16.5.sdk.tar.xz
           ls -lh
 
       - name: Build Release Package
